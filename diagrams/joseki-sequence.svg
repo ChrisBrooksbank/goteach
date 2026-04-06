@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <!-- Board background (corner area only) -->
+  <rect width="240" height="240" fill="#DCB35C"/>
+
+  <!-- Grid lines (7x7 area representing a corner) -->
+  <g stroke="#333" stroke-width="1">
+    <!-- Vertical lines -->
+    <line x1="30" y1="30" x2="30" y2="210"/>
+    <line x1="60" y1="30" x2="60" y2="210"/>
+    <line x1="90" y1="30" x2="90" y2="210"/>
+    <line x1="120" y1="30" x2="120" y2="210"/>
+    <line x1="150" y1="30" x2="150" y2="210"/>
+    <line x1="180" y1="30" x2="180" y2="210"/>
+    <line x1="210" y1="30" x2="210" y2="210"/>
+    <!-- Horizontal lines -->
+    <line x1="30" y1="30" x2="210" y2="30"/>
+    <line x1="30" y1="60" x2="210" y2="60"/>
+    <line x1="30" y1="90" x2="210" y2="90"/>
+    <line x1="30" y1="120" x2="210" y2="120"/>
+    <line x1="30" y1="150" x2="210" y2="150"/>
+    <line x1="30" y1="180" x2="210" y2="180"/>
+    <line x1="30" y1="210" x2="210" y2="210"/>
+  </g>
+
+  <!-- Board edge indicators -->
+  <line x1="25" y1="30" x2="25" y2="210" stroke="#333" stroke-width="3"/>
+  <line x1="30" y1="215" x2="210" y2="215" stroke="#333" stroke-width="3"/>
+
+  <!-- Star point at 3-3 (in this local view, that's position 90,90 from edges) -->
+  <circle cx="90" cy="150" r="3" fill="#333"/>
+
+  <defs>
+    <radialGradient id="bg" cx="40%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#555"/>
+      <stop offset="100%" stop-color="#222"/>
+    </radialGradient>
+    <radialGradient id="wg" cx="40%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#FFF"/>
+      <stop offset="100%" stop-color="#EEE"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Move 1: Black at 3-4 point (column 3, row 4 from corner = 90, 120) -->
+  <circle cx="90" cy="120" r="13" fill="url(#bg)"/>
+  <text x="90" y="124" font-size="11" fill="white" text-anchor="middle" font-weight="bold">1</text>
+
+  <!-- Move 2: White low approach at 5-3 (column 5, row 3 = 150, 150) -->
+  <circle cx="150" cy="150" r="13" fill="url(#wg)" stroke="#999" stroke-width="1"/>
+  <text x="150" y="154" font-size="11" fill="#333" text-anchor="middle" font-weight="bold">2</text>
+
+  <!-- Move 3: Black pincer/extension at 3-6 (two-space high extension: 60, 90) -->
+  <circle cx="60" cy="180" r="13" fill="url(#bg)"/>
+  <text x="60" y="184" font-size="11" fill="white" text-anchor="middle" font-weight="bold">3</text>
+
+  <!-- Move 4: White jumps to 5-5 -->
+  <circle cx="150" cy="90" r="13" fill="url(#wg)" stroke="#999" stroke-width="1"/>
+  <text x="150" y="94" font-size="11" fill="#333" text-anchor="middle" font-weight="bold">4</text>
+
+  <!-- Move 5: Black blocks at 3-5 -->
+  <circle cx="90" cy="150" r="13" fill="url(#bg)"/>
+  <text x="90" y="154" font-size="11" fill="white" text-anchor="middle" font-weight="bold">5</text>
+
+  <!-- Move 6: White extends -->
+  <circle cx="150" cy="120" r="13" fill="url(#wg)" stroke="#999" stroke-width="1"/>
+  <text x="150" y="124" font-size="11" fill="#333" text-anchor="middle" font-weight="bold">6</text>
+
+  <!-- Labels -->
+  <text x="30" y="230" font-size="9" fill="#555">← board edge</text>
+  <text x="12" y="120" font-size="9" fill="#555" transform="rotate(-90, 12, 120)">board edge →</text>
+  <text x="90" y="20" font-size="10" fill="#333" text-anchor="middle" font-weight="bold">3-4 Point Low Approach Joseki</text>
+</svg>

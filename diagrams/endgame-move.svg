@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <radialGradient id="bk" cx="40%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#555"/>
+      <stop offset="100%" stop-color="#222"/>
+    </radialGradient>
+    <radialGradient id="wt" cx="40%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#FFF"/>
+      <stop offset="100%" stop-color="#EEE"/>
+    </radialGradient>
+  </defs>
+
+  <!-- BEFORE -->
+  <text x="90" y="15" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Before</text>
+  <rect x="10" y="20" width="170" height="150" fill="#DCB35C"/>
+  <g stroke="#333" stroke-width="1">
+    <line x1="30" y1="40" x2="30" y2="150"/>
+    <line x1="60" y1="40" x2="60" y2="150"/>
+    <line x1="90" y1="40" x2="90" y2="150"/>
+    <line x1="120" y1="40" x2="120" y2="150"/>
+    <line x1="150" y1="40" x2="150" y2="150"/>
+    <line x1="30" y1="40" x2="150" y2="40"/>
+    <line x1="30" y1="70" x2="150" y2="70"/>
+    <line x1="30" y1="100" x2="150" y2="100"/>
+    <line x1="30" y1="130" x2="150" y2="130"/>
+    <line x1="30" y1="150" x2="150" y2="150"/>
+  </g>
+  <!-- Board edge -->
+  <line x1="155" y1="35" x2="155" y2="155" stroke="#333" stroke-width="3"/>
+
+  <!-- Black stones (left side wall) -->
+  <circle cx="60" cy="40" r="12" fill="url(#bk)"/>
+  <circle cx="60" cy="70" r="12" fill="url(#bk)"/>
+  <circle cx="60" cy="100" r="12" fill="url(#bk)"/>
+  <circle cx="60" cy="130" r="12" fill="url(#bk)"/>
+
+  <!-- White stones (right side wall) -->
+  <circle cx="120" cy="40" r="12" fill="url(#wt)" stroke="#999" stroke-width="1"/>
+  <circle cx="120" cy="70" r="12" fill="url(#wt)" stroke="#999" stroke-width="1"/>
+  <circle cx="120" cy="100" r="12" fill="url(#wt)" stroke="#999" stroke-width="1"/>
+  <circle cx="120" cy="130" r="12" fill="url(#wt)" stroke="#999" stroke-width="1"/>
+
+  <!-- Contested points -->
+  <rect x="84" y="35" width="12" height="12" fill="none" stroke="#C44" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="84" y="65" width="12" height="12" fill="none" stroke="#C44" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="84" y="95" width="12" height="12" fill="none" stroke="#C44" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="84" y="125" width="12" height="12" fill="none" stroke="#C44" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="90" y="160" font-size="8" fill="#C44" text-anchor="middle">contested</text>
+
+  <!-- Arrow -->
+  <text x="200" y="95" font-size="24" fill="#333">&#8594;</text>
+
+  <!-- AFTER -->
+  <text x="310" y="15" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">After Black plays</text>
+  <rect x="220" y="20" width="170" height="150" fill="#DCB35C"/>
+  <g stroke="#333" stroke-width="1">
+    <line x1="240" y1="40" x2="240" y2="150"/>
+    <line x1="270" y1="40" x2="270" y2="150"/>
+    <line x1="300" y1="40" x2="300" y2="150"/>
+    <line x1="330" y1="40" x2="330" y2="150"/>
+    <line x1="360" y1="40" x2="360" y2="150"/>
+    <line x1="240" y1="40" x2="360" y2="40"/>
+    <line x1="240" y1="70" x2="360" y2="70"/>
+    <line x1="240" y1="100" x2="360" y2="100"/>
+    <line x1="240" y1="130" x2="360" y2="130"/>
+    <line x1="240" y1="150" x2="360" y2="150"/>
+  </g>
+  <!-- Board edge -->
+  <line x1="365" y1="35" x2="365" y2="155" stroke="#333" stroke-width="3"/>
+
+  <!-- Black stones (wall + new move) -->
+  <circle cx="270" cy="40" r="12" fill="url(#bk)"/>
+  <circle cx="270" cy="70" r="12" fill="url(#bk)"/>
+  <circle cx="270" cy="100" r="12" fill="url(#bk)"/>
+  <circle cx="270" cy="130" r="12" fill="url(#bk)"/>
+  <!-- New black stone -->
+  <circle cx="300" cy="40" r="12" fill="url(#bk)"/>
+  <text x="300" y="44" font-size="9" fill="white" text-anchor="middle" font-weight="bold">new</text>
+  <circle cx="300" cy="70" r="12" fill="url(#bk)"/>
+  <circle cx="300" cy="100" r="12" fill="url(#bk)"/>
+  <circle cx="300" cy="130" r="12" fill="url(#bk)"/>
+
+  <!-- White stones -->
+  <circle cx="330" cy="40" r="12" fill="url(#wt)" stroke="#999" stroke-width="1"/>
+  <circle cx="330" cy="70" r="12" fill="url(#wt)" stroke="#999" stroke-width="1"/>
+  <circle cx="330" cy="100" r="12" fill="url(#wt)" stroke="#999" stroke-width="1"/>
+  <circle cx="330" cy="130" r="12" fill="url(#wt)" stroke="#999" stroke-width="1"/>
+
+  <!-- Territory markers for Black -->
+  <text x="300" y="165" font-size="9" fill="#338" text-anchor="middle">+4 for Black</text>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 440 200" xmlns="http://www.w3.org/2000/svg" style="max-width:440px;" font-family="sans-serif">
+  <defs>
+    <radialGradient id="bg3" cx="40%" cy="35%">
+      <stop offset="0%" stop-color="#555"/>
+      <stop offset="100%" stop-color="#222"/>
+    </radialGradient>
+    <radialGradient id="wg3" cx="40%" cy="35%">
+      <stop offset="0%" stop-color="#FFF"/>
+      <stop offset="100%" stop-color="#EEE"/>
+    </radialGradient>
+  </defs>
+  <!-- BEFORE -->
+  <rect x="0" y="0" width="200" height="200" fill="#DCB35C"/>
+  <line x1="20" y1="60" x2="180" y2="60" stroke="#333" stroke-width="1"/>
+  <line x1="20" y1="100" x2="180" y2="100" stroke="#333" stroke-width="1"/>
+  <line x1="20" y1="140" x2="180" y2="140" stroke="#333" stroke-width="1"/>
+  <line x1="60" y1="20" x2="60" y2="180" stroke="#333" stroke-width="1"/>
+  <line x1="100" y1="20" x2="100" y2="180" stroke="#333" stroke-width="1"/>
+  <line x1="140" y1="20" x2="140" y2="180" stroke="#333" stroke-width="1"/>
+  <!-- White stone to be captured at 100,100 -->
+  <circle cx="100" cy="100" r="16" fill="url(#wg3)" stroke="#999" stroke-width="1"/>
+  <!-- Black stones surrounding: top, left, right -->
+  <circle cx="100" cy="60" r="16" fill="url(#bg3)"/>
+  <circle cx="60" cy="100" r="16" fill="url(#bg3)"/>
+  <circle cx="140" cy="100" r="16" fill="url(#bg3)"/>
+  <!-- One liberty remains (bottom) -->
+  <circle cx="100" cy="140" r="5" fill="#4CAF50" opacity="0.8"/>
+  <text x="100" y="18" text-anchor="middle" font-size="11" fill="#333">BEFORE</text>
+  <text x="100" y="185" text-anchor="middle" font-size="9" fill="#333">1 liberty left (green)</text>
+  <!-- Arrow -->
+  <rect x="200" y="0" width="40" height="200" fill="#f5f0e0"/>
+  <text x="220" y="105" text-anchor="middle" font-size="20" fill="#333">&rarr;</text>
+  <!-- AFTER -->
+  <rect x="240" y="0" width="200" height="200" fill="#DCB35C"/>
+  <line x1="260" y1="60" x2="420" y2="60" stroke="#333" stroke-width="1"/>
+  <line x1="260" y1="100" x2="420" y2="100" stroke="#333" stroke-width="1"/>
+  <line x1="260" y1="140" x2="420" y2="140" stroke="#333" stroke-width="1"/>
+  <line x1="300" y1="20" x2="300" y2="180" stroke="#333" stroke-width="1"/>
+  <line x1="340" y1="20" x2="340" y2="180" stroke="#333" stroke-width="1"/>
+  <line x1="380" y1="20" x2="380" y2="180" stroke="#333" stroke-width="1"/>
+  <!-- Black stones surrounding, now including bottom -->
+  <circle cx="340" cy="60" r="16" fill="url(#bg3)"/>
+  <circle cx="300" cy="100" r="16" fill="url(#bg3)"/>
+  <circle cx="380" cy="100" r="16" fill="url(#bg3)"/>
+  <circle cx="340" cy="140" r="16" fill="url(#bg3)"/>
+  <!-- White stone is gone! -->
+  <text x="340" y="18" text-anchor="middle" font-size="11" fill="#333">AFTER</text>
+  <text x="340" y="185" text-anchor="middle" font-size="9" fill="#333">White captured &amp; removed</text>
+</svg>

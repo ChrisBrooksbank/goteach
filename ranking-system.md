@@ -14,62 +14,7 @@ The Go ranking system uses **kyu** and **dan** grades, a structure that predates
 
 ## The Rank Scale
 
-<svg viewBox="0 0 800 140" xmlns="http://www.w3.org/2000/svg" style="max-width:800px;" font-family="sans-serif">
-  <defs>
-    <linearGradient id="rankGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4CAF50"/>
-      <stop offset="25%" stop-color="#2196F3"/>
-      <stop offset="50%" stop-color="#3F51B5"/>
-      <stop offset="70%" stop-color="#DAA520"/>
-      <stop offset="85%" stop-color="#FF9800"/>
-      <stop offset="100%" stop-color="#F44336"/>
-    </linearGradient>
-  </defs>
-  <!-- Main bar -->
-  <rect x="40" y="40" width="720" height="30" rx="6" fill="url(#rankGrad)"/>
-  <!-- Section dividers -->
-  <line x1="520" y1="35" x2="520" y2="75" stroke="#FFF" stroke-width="2"/>
-  <line x1="640" y1="35" x2="640" y2="75" stroke="#FFF" stroke-width="2"/>
-  <!-- Tick marks and labels along the bar -->
-  <!-- 30k -->
-  <line x1="40" y1="72" x2="40" y2="82" stroke="#333" stroke-width="1"/>
-  <text x="40" y="96" text-anchor="middle" font-size="10" fill="#333">30k</text>
-  <!-- 20k -->
-  <line x1="200" y1="72" x2="200" y2="82" stroke="#333" stroke-width="1"/>
-  <text x="200" y="96" text-anchor="middle" font-size="10" fill="#333">20k</text>
-  <!-- 10k -->
-  <line x1="360" y1="72" x2="360" y2="82" stroke="#333" stroke-width="1"/>
-  <text x="360" y="96" text-anchor="middle" font-size="10" fill="#333">10k</text>
-  <!-- 1k -->
-  <line x1="504" y1="72" x2="504" y2="82" stroke="#333" stroke-width="1"/>
-  <text x="504" y="96" text-anchor="middle" font-size="10" fill="#333">1k</text>
-  <!-- 1d -->
-  <line x1="536" y1="72" x2="536" y2="82" stroke="#333" stroke-width="1"/>
-  <text x="536" y="96" text-anchor="middle" font-size="10" fill="#333">1d</text>
-  <!-- 7d -->
-  <line x1="630" y1="72" x2="630" y2="82" stroke="#333" stroke-width="1"/>
-  <text x="630" y="96" text-anchor="middle" font-size="10" fill="#333">7d</text>
-  <!-- 1p -->
-  <line x1="656" y1="72" x2="656" y2="82" stroke="#333" stroke-width="1"/>
-  <text x="656" y="96" text-anchor="middle" font-size="10" fill="#333">1p</text>
-  <!-- 9p -->
-  <line x1="760" y1="72" x2="760" y2="82" stroke="#333" stroke-width="1"/>
-  <text x="760" y="96" text-anchor="middle" font-size="10" fill="#333">9p</text>
-  <!-- Section labels above -->
-  <text x="280" y="28" text-anchor="middle" font-size="12" font-weight="bold" fill="#2E7D32">Kyu (Student)</text>
-  <text x="580" y="28" text-anchor="middle" font-size="12" font-weight="bold" fill="#B8860B">Amateur Dan</text>
-  <text x="708" y="28" text-anchor="middle" font-size="12" font-weight="bold" fill="#C62828">Professional</text>
-  <!-- Milestone markers -->
-  <circle cx="40" cy="55" r="4" fill="#FFF" stroke="#333" stroke-width="1"/>
-  <text x="40" y="120" text-anchor="middle" font-size="8" fill="#666">Absolute</text>
-  <text x="40" y="130" text-anchor="middle" font-size="8" fill="#666">Beginner</text>
-  <circle cx="520" cy="55" r="4" fill="#FFF" stroke="#333" stroke-width="1"/>
-  <text x="520" y="120" text-anchor="middle" font-size="8" fill="#666">Kyu/Dan</text>
-  <text x="520" y="130" text-anchor="middle" font-size="8" fill="#666">Boundary</text>
-  <circle cx="640" cy="55" r="4" fill="#FFF" stroke="#333" stroke-width="1"/>
-  <text x="640" y="120" text-anchor="middle" font-size="8" fill="#666">Pro</text>
-  <text x="640" y="130" text-anchor="middle" font-size="8" fill="#666">Threshold</text>
-</svg>
+![Go rank scale from 30 kyu to 9 dan professional](diagrams/rank-scale.svg)
 
 *The rank scale from 30 kyu (absolute beginner) through amateur dan to 9p (professional). Kyu ranks count down; dan ranks count up.*
 

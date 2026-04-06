@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 460 160" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <!-- Board backgrounds -->
+  <rect x="0" y="0" width="150" height="160" rx="4" fill="#DCB35C"/>
+  <rect x="155" y="0" width="150" height="160" rx="4" fill="#DCB35C"/>
+  <rect x="310" y="0" width="150" height="160" rx="4" fill="#DCB35C"/>
+
+  <!-- CENTER STONE (4 liberties) -->
+  <!-- Grid lines -->
+  <line x1="25" y1="30" x2="125" y2="30" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="55" x2="125" y2="55" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="80" x2="125" y2="80" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="105" x2="125" y2="105" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="130" x2="125" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="30" x2="25" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="50" y1="30" x2="50" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="75" y1="30" x2="75" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="100" y1="30" x2="100" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="125" y1="30" x2="125" y2="130" stroke="#333" stroke-width="1"/>
+  <!-- Black stone in center -->
+  <defs>
+    <radialGradient id="black-stone" cx="0.4" cy="0.35">
+      <stop offset="0%" stop-color="#555"/>
+      <stop offset="100%" stop-color="#222"/>
+    </radialGradient>
+    <radialGradient id="white-stone" cx="0.4" cy="0.35">
+      <stop offset="0%" stop-color="#FFF"/>
+      <stop offset="100%" stop-color="#EEE"/>
+    </radialGradient>
+  </defs>
+  <circle cx="75" cy="80" r="11" fill="url(#black-stone)"/>
+  <!-- Liberty markers -->
+  <circle cx="75" cy="55" r="5" fill="#4CAF50" opacity="0.8"/>
+  <circle cx="75" cy="105" r="5" fill="#4CAF50" opacity="0.8"/>
+  <circle cx="50" cy="80" r="5" fill="#4CAF50" opacity="0.8"/>
+  <circle cx="100" cy="80" r="5" fill="#4CAF50" opacity="0.8"/>
+  <text x="75" y="150" text-anchor="middle" font-size="10" fill="#333">Center: 4 liberties</text>
+
+  <!-- EDGE STONE (3 liberties) -->
+  <line x1="180" y1="30" x2="280" y2="30" stroke="#333" stroke-width="1"/>
+  <line x1="180" y1="55" x2="280" y2="55" stroke="#333" stroke-width="1"/>
+  <line x1="180" y1="80" x2="280" y2="80" stroke="#333" stroke-width="1"/>
+  <line x1="180" y1="105" x2="280" y2="105" stroke="#333" stroke-width="1"/>
+  <line x1="180" y1="130" x2="280" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="180" y1="30" x2="180" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="205" y1="30" x2="205" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="230" y1="30" x2="230" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="255" y1="30" x2="255" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="280" y1="30" x2="280" y2="130" stroke="#333" stroke-width="1"/>
+  <!-- Black stone on edge -->
+  <circle cx="180" cy="80" r="11" fill="url(#black-stone)"/>
+  <!-- Liberty markers -->
+  <circle cx="180" cy="55" r="5" fill="#4CAF50" opacity="0.8"/>
+  <circle cx="180" cy="105" r="5" fill="#4CAF50" opacity="0.8"/>
+  <circle cx="205" cy="80" r="5" fill="#4CAF50" opacity="0.8"/>
+  <text x="230" y="150" text-anchor="middle" font-size="10" fill="#333">Edge: 3 liberties</text>
+
+  <!-- CORNER STONE (2 liberties) -->
+  <line x1="335" y1="30" x2="435" y2="30" stroke="#333" stroke-width="1"/>
+  <line x1="335" y1="55" x2="435" y2="55" stroke="#333" stroke-width="1"/>
+  <line x1="335" y1="80" x2="435" y2="80" stroke="#333" stroke-width="1"/>
+  <line x1="335" y1="105" x2="435" y2="105" stroke="#333" stroke-width="1"/>
+  <line x1="335" y1="130" x2="435" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="335" y1="30" x2="335" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="360" y1="30" x2="360" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="385" y1="30" x2="385" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="410" y1="30" x2="410" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="435" y1="30" x2="435" y2="130" stroke="#333" stroke-width="1"/>
+  <!-- Black stone in corner -->
+  <circle cx="335" cy="30" r="11" fill="url(#black-stone)"/>
+  <!-- Liberty markers -->
+  <circle cx="360" cy="30" r="5" fill="#4CAF50" opacity="0.8"/>
+  <circle cx="335" cy="55" r="5" fill="#4CAF50" opacity="0.8"/>
+  <text x="385" y="150" text-anchor="middle" font-size="10" fill="#333">Corner: 2 liberties</text>
+</svg>

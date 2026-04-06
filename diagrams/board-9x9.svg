@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" style="max-width:280px;" font-family="sans-serif">
+  <rect width="300" height="300" fill="#DCB35C"/>
+  <!-- 9x9 grid: spacing 30, offset 30 -->
+  <line x1="30" y1="30" x2="270" y2="30" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="60" x2="270" y2="60" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="90" x2="270" y2="90" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="120" x2="270" y2="120" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="150" x2="270" y2="150" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="180" x2="270" y2="180" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="210" x2="270" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="240" x2="270" y2="240" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="270" x2="270" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="30" x2="30" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="60" y1="30" x2="60" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="90" y1="30" x2="90" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="120" y1="30" x2="120" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="150" y1="30" x2="150" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="180" y1="30" x2="180" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="210" y1="30" x2="210" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="240" y1="30" x2="240" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="270" y1="30" x2="270" y2="270" stroke="#333" stroke-width="1"/>
+  <!-- Star points: corners at 3-3 (idx 2) and center (idx 4) -->
+  <circle cx="90" cy="90" r="3" fill="#333"/>
+  <circle cx="210" cy="90" r="3" fill="#333"/>
+  <circle cx="150" cy="150" r="3" fill="#333"/>
+  <circle cx="90" cy="210" r="3" fill="#333"/>
+  <circle cx="210" cy="210" r="3" fill="#333"/>
+  <!-- Labels -->
+  <text x="150" y="295" text-anchor="middle" font-size="11" fill="#333">9x9 beginner board</text>
+</svg>

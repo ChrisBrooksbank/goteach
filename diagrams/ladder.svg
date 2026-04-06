@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 250 250" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <radialGradient id="bs7" cx="0.4" cy="0.35">
+      <stop offset="0%" stop-color="#555"/>
+      <stop offset="100%" stop-color="#222"/>
+    </radialGradient>
+    <radialGradient id="ws7" cx="0.4" cy="0.35">
+      <stop offset="0%" stop-color="#FFF"/>
+      <stop offset="100%" stop-color="#EEE"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="250" height="250" rx="4" fill="#DCB35C"/>
+  <text x="125" y="15" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Ladder Sequence</text>
+
+  <!-- 7x7 grid -->
+  <line x1="25" y1="30" x2="205" y2="30" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="60" x2="205" y2="60" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="90" x2="205" y2="90" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="120" x2="205" y2="120" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="150" x2="205" y2="150" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="180" x2="205" y2="180" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="210" x2="205" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="25" y1="30" x2="25" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="55" y1="30" x2="55" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="85" y1="30" x2="85" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="115" y1="30" x2="115" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="145" y1="30" x2="145" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="175" y1="30" x2="175" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="205" y1="30" x2="205" y2="210" stroke="#333" stroke-width="1"/>
+
+  <!-- Initial position: White stone being chased -->
+  <!-- Starting white atari setup -->
+  <circle cx="115" cy="60" r="12" fill="url(#bs7)"/>
+  <circle cx="85" cy="90" r="12" fill="url(#bs7)"/>
+  <circle cx="115" cy="90" r="12" fill="url(#ws7)" stroke="#999" stroke-width="1"/>
+
+  <!-- Move 1: White tries to escape -->
+  <circle cx="145" cy="90" r="12" fill="url(#ws7)" stroke="#999" stroke-width="1"/>
+  <text x="145" y="94" text-anchor="middle" font-size="9" fill="#333" font-weight="bold">2</text>
+
+  <!-- Move 1: Black atari -->
+  <circle cx="145" cy="60" r="12" fill="url(#bs7)"/>
+  <text x="145" y="64" text-anchor="middle" font-size="9" fill="#FFF" font-weight="bold">1</text>
+
+  <!-- Move 3: Black atari again -->
+  <circle cx="175" cy="120" r="12" fill="url(#bs7)"/>
+  <text x="175" y="124" text-anchor="middle" font-size="9" fill="#FFF" font-weight="bold">3</text>
+
+  <!-- Move 2: White escapes down -->
+  <circle cx="145" cy="120" r="12" fill="url(#ws7)" stroke="#999" stroke-width="1"/>
+  <text x="145" y="124" text-anchor="middle" font-size="9" fill="#333" font-weight="bold">4</text>
+
+  <!-- Move 5: Black continues -->
+  <circle cx="175" cy="150" r="12" fill="url(#bs7)"/>
+  <text x="175" y="154" text-anchor="middle" font-size="9" fill="#FFF" font-weight="bold">5</text>
+
+  <!-- Move 4: White keeps running -->
+  <circle cx="145" cy="150" r="12" fill="url(#ws7)" stroke="#999" stroke-width="1"/>
+  <text x="145" y="154" text-anchor="middle" font-size="9" fill="#333" font-weight="bold">6</text>
+
+  <!-- Arrow showing zigzag direction -->
+  <line x1="120" y1="225" x2="190" y2="225" stroke="#333" stroke-width="1" marker-end="url(#arrowhead)"/>
+  <text x="125" y="240" text-anchor="middle" font-size="9" fill="#333">Zigzag chase toward edge</text>
+</svg>

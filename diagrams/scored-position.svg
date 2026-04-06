@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 330 330" xmlns="http://www.w3.org/2000/svg" style="max-width:320px;" font-family="sans-serif">
+  <defs>
+    <radialGradient id="bg4" cx="40%" cy="35%">
+      <stop offset="0%" stop-color="#555"/>
+      <stop offset="100%" stop-color="#222"/>
+    </radialGradient>
+    <radialGradient id="wg4" cx="40%" cy="35%">
+      <stop offset="0%" stop-color="#FFF"/>
+      <stop offset="100%" stop-color="#EEE"/>
+    </radialGradient>
+  </defs>
+  <rect width="330" height="330" fill="#DCB35C"/>
+  <!-- 9x9 grid, spacing 30, offset 30 -->
+  <line x1="30" y1="30" x2="270" y2="30" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="60" x2="270" y2="60" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="90" x2="270" y2="90" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="120" x2="270" y2="120" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="150" x2="270" y2="150" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="180" x2="270" y2="180" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="210" x2="270" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="240" x2="270" y2="240" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="270" x2="270" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="30" x2="30" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="60" y1="30" x2="60" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="90" y1="30" x2="90" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="120" y1="30" x2="120" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="150" y1="30" x2="150" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="180" y1="30" x2="180" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="210" y1="30" x2="210" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="240" y1="30" x2="240" y2="270" stroke="#333" stroke-width="1"/>
+  <line x1="270" y1="30" x2="270" y2="270" stroke="#333" stroke-width="1"/>
+  <!-- Black territory shading (top-left region) -->
+  <rect x="16" y="16" width="118" height="88" fill="rgba(34,34,34,0.15)" rx="3"/>
+  <!-- White territory shading (bottom-right region) -->
+  <rect x="166" y="196" width="118" height="88" fill="rgba(238,238,238,0.35)" rx="3" stroke="#999" stroke-width="0.5"/>
+  <!-- Black stones forming top-left wall -->
+  <circle cx="30" cy="120" r="12" fill="url(#bg4)"/>
+  <circle cx="60" cy="120" r="12" fill="url(#bg4)"/>
+  <circle cx="90" cy="120" r="12" fill="url(#bg4)"/>
+  <circle cx="120" cy="120" r="12" fill="url(#bg4)"/>
+  <circle cx="150" cy="120" r="12" fill="url(#bg4)"/>
+  <circle cx="150" cy="90" r="12" fill="url(#bg4)"/>
+  <circle cx="150" cy="60" r="12" fill="url(#bg4)"/>
+  <circle cx="150" cy="30" r="12" fill="url(#bg4)"/>
+  <!-- White stones forming bottom-right wall -->
+  <circle cx="150" cy="180" r="12" fill="url(#wg4)" stroke="#999" stroke-width="1"/>
+  <circle cx="180" cy="180" r="12" fill="url(#wg4)" stroke="#999" stroke-width="1"/>
+  <circle cx="210" cy="180" r="12" fill="url(#wg4)" stroke="#999" stroke-width="1"/>
+  <circle cx="240" cy="180" r="12" fill="url(#wg4)" stroke="#999" stroke-width="1"/>
+  <circle cx="270" cy="180" r="12" fill="url(#wg4)" stroke="#999" stroke-width="1"/>
+  <circle cx="150" cy="210" r="12" fill="url(#wg4)" stroke="#999" stroke-width="1"/>
+  <circle cx="150" cy="240" r="12" fill="url(#wg4)" stroke="#999" stroke-width="1"/>
+  <circle cx="150" cy="270" r="12" fill="url(#wg4)" stroke="#999" stroke-width="1"/>
+  <!-- Labels -->
+  <text x="75" y="65" text-anchor="middle" font-size="11" font-weight="bold" fill="#222">Black</text>
+  <text x="75" y="78" text-anchor="middle" font-size="10" fill="#222">territory</text>
+  <text x="220" y="240" text-anchor="middle" font-size="11" font-weight="bold" fill="#555">White</text>
+  <text x="220" y="253" text-anchor="middle" font-size="10" fill="#555">territory</text>
+  <text x="150" y="320" text-anchor="middle" font-size="10" fill="#333">Shaded areas = surrounded territory</text>
+</svg>

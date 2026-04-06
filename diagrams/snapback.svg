@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 450 165" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <radialGradient id="bs9" cx="0.4" cy="0.35">
+      <stop offset="0%" stop-color="#555"/>
+      <stop offset="100%" stop-color="#222"/>
+    </radialGradient>
+    <radialGradient id="ws9" cx="0.4" cy="0.35">
+      <stop offset="0%" stop-color="#FFF"/>
+      <stop offset="100%" stop-color="#EEE"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Step 1 -->
+  <rect x="0" y="0" width="140" height="165" rx="4" fill="#DCB35C"/>
+  <text x="70" y="14" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">Step 1: Setup</text>
+  <line x1="15" y1="30" x2="125" y2="30" stroke="#333" stroke-width="1"/>
+  <line x1="15" y1="55" x2="125" y2="55" stroke="#333" stroke-width="1"/>
+  <line x1="15" y1="80" x2="125" y2="80" stroke="#333" stroke-width="1"/>
+  <line x1="15" y1="105" x2="125" y2="105" stroke="#333" stroke-width="1"/>
+  <line x1="15" y1="130" x2="125" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="15" y1="30" x2="15" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="40" y1="30" x2="40" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="65" y1="30" x2="65" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="90" y1="30" x2="90" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="125" y1="30" x2="125" y2="130" stroke="#333" stroke-width="1"/>
+  <!-- Black stones surrounding with gap -->
+  <circle cx="40" cy="55" r="10" fill="url(#bs9)"/>
+  <circle cx="65" cy="55" r="10" fill="url(#bs9)"/>
+  <circle cx="90" cy="55" r="10" fill="url(#bs9)"/>
+  <circle cx="40" cy="80" r="10" fill="url(#bs9)"/>
+  <circle cx="90" cy="80" r="10" fill="url(#bs9)"/>
+  <circle cx="40" cy="105" r="10" fill="url(#bs9)"/>
+  <circle cx="65" cy="105" r="10" fill="url(#bs9)"/>
+  <!-- White stone to sacrifice -->
+  <circle cx="65" cy="80" r="10" fill="url(#ws9)" stroke="#999" stroke-width="1"/>
+  <text x="65" y="83" text-anchor="middle" font-size="8" fill="#333" font-weight="bold">1</text>
+  <text x="70" y="150" text-anchor="middle" font-size="9" fill="#333">White plays 1</text>
+
+  <!-- Step 2 -->
+  <rect x="155" y="0" width="140" height="165" rx="4" fill="#DCB35C"/>
+  <text x="225" y="14" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">Step 2: Capture</text>
+  <line x1="170" y1="30" x2="280" y2="30" stroke="#333" stroke-width="1"/>
+  <line x1="170" y1="55" x2="280" y2="55" stroke="#333" stroke-width="1"/>
+  <line x1="170" y1="80" x2="280" y2="80" stroke="#333" stroke-width="1"/>
+  <line x1="170" y1="105" x2="280" y2="105" stroke="#333" stroke-width="1"/>
+  <line x1="170" y1="130" x2="280" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="170" y1="30" x2="170" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="195" y1="30" x2="195" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="220" y1="30" x2="220" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="245" y1="30" x2="245" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="280" y1="30" x2="280" y2="130" stroke="#333" stroke-width="1"/>
+  <!-- Black ataris but White captures -->
+  <circle cx="195" cy="55" r="10" fill="url(#bs9)"/>
+  <circle cx="220" cy="55" r="10" fill="url(#bs9)"/>
+  <circle cx="245" cy="55" r="10" fill="url(#bs9)"/>
+  <circle cx="195" cy="80" r="10" fill="url(#bs9)"/>
+  <circle cx="245" cy="80" r="10" fill="url(#bs9)"/>
+  <circle cx="195" cy="105" r="10" fill="url(#bs9)"/>
+  <circle cx="220" cy="105" r="10" fill="url(#bs9)"/>
+  <circle cx="220" cy="80" r="10" fill="url(#ws9)" stroke="#999" stroke-width="1"/>
+  <!-- White captures the black stone at 90,105 equiv -->
+  <circle cx="245" cy="105" r="10" fill="url(#ws9)" stroke="#999" stroke-width="1"/>
+  <text x="245" y="108" text-anchor="middle" font-size="8" fill="#333" font-weight="bold">2</text>
+  <text x="225" y="150" text-anchor="middle" font-size="9" fill="#333">White 2 captures</text>
+
+  <!-- Step 3 -->
+  <rect x="310" y="0" width="140" height="165" rx="4" fill="#DCB35C"/>
+  <text x="380" y="14" text-anchor="middle" font-size="10" font-weight="bold" fill="#C62828">Step 3: Snapback!</text>
+  <line x1="325" y1="30" x2="435" y2="30" stroke="#333" stroke-width="1"/>
+  <line x1="325" y1="55" x2="435" y2="55" stroke="#333" stroke-width="1"/>
+  <line x1="325" y1="80" x2="435" y2="80" stroke="#333" stroke-width="1"/>
+  <line x1="325" y1="105" x2="435" y2="105" stroke="#333" stroke-width="1"/>
+  <line x1="325" y1="130" x2="435" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="325" y1="30" x2="325" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="350" y1="30" x2="350" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="375" y1="30" x2="375" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="400" y1="30" x2="400" y2="130" stroke="#333" stroke-width="1"/>
+  <line x1="435" y1="30" x2="435" y2="130" stroke="#333" stroke-width="1"/>
+  <!-- Black recaptures! -->
+  <circle cx="350" cy="55" r="10" fill="url(#bs9)"/>
+  <circle cx="375" cy="55" r="10" fill="url(#bs9)"/>
+  <circle cx="400" cy="55" r="10" fill="url(#bs9)"/>
+  <circle cx="350" cy="80" r="10" fill="url(#bs9)"/>
+  <circle cx="400" cy="80" r="10" fill="url(#bs9)"/>
+  <circle cx="350" cy="105" r="10" fill="url(#bs9)"/>
+  <circle cx="375" cy="105" r="10" fill="url(#bs9)"/>
+  <!-- Black plays to recapture both white stones -->
+  <circle cx="400" cy="105" r="10" fill="url(#bs9)"/>
+  <text x="400" y="108" text-anchor="middle" font-size="8" fill="#FFF" font-weight="bold">3</text>
+  <!-- Mark captured area -->
+  <rect x="370" y="75" width="10" height="10" fill="none" stroke="#C62828" stroke-width="2"/>
+  <text x="380" y="150" text-anchor="middle" font-size="9" fill="#C62828">Black 3 recaptures both!</text>
+</svg>
